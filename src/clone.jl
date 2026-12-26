@@ -23,5 +23,5 @@ function clone(learner, args...; kwargs...)
         name in rep_names && return getproperty(reps, name)
         getproperty(learner, name)
     end
-    return LearnAPI.constructor(learner)(NamedTuple{names}(new_values)...)
+    return LearnAPI.constructor(learner)(; NamedTuple{names}(new_values)...)
 end
